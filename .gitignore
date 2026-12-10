@@ -1,0 +1,10 @@
+*.pcap
+*.pcapng
+*.key
+*.pem
+*.p12
+*.log
+.env
+__pycache__/
+private/
+backups/

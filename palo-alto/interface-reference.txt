@@ -1,0 +1,10 @@
+# Illustrative PAN-OS configuration-mode fragment; review before use.
+set network interface ethernet ethernet1/1 layer3 ip 192.0.2.2/24
+set network interface ethernet ethernet1/2 layer3 ip 10.10.10.1/24
+set zone untrust network layer3 ethernet1/1
+set zone users network layer3 ethernet1/2
+set network virtual-router default interface ethernet1/1
+set network virtual-router default interface ethernet1/2
+set network virtual-router default routing-table ip static-route upstream destination 0.0.0.0/0
+set network virtual-router default routing-table ip static-route upstream nexthop ip-address 192.0.2.1
+# Remaining interfaces and policies must be configured for the chosen topology.

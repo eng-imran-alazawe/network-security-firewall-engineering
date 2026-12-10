@@ -1,0 +1,7 @@
+name,source_zone,destination_zone,source,destination,protocol,port,action
+users-web,users,servers,10.10.10.0/24,10.10.20.10/32,tcp,443,allow
+users-dns-udp,users,servers,10.10.10.0/24,10.10.20.53/32,udp,53,allow
+users-dns-tcp,users,servers,10.10.10.0/24,10.10.20.53/32,tcp,53,allow
+admin-ssh,management,servers,10.10.99.10/32,10.10.20.0/24,tcp,22,allow
+public-web,untrust,dmz,0.0.0.0/0,192.0.2.20/32,tcp,443,allow
+default-deny,any,any,0.0.0.0/0,0.0.0.0/0,any,any,deny
